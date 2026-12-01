@@ -178,6 +178,7 @@
   .bar nav a:focus-visible, .brand:focus-visible { outline: 2px solid var(--terracotta); outline-offset: 2px; }
   @media (hover: hover) and (pointer: fine) { .bar nav a:hover { background: rgb(29 27 25 / 0.07); color: var(--ink); } }
   @media (min-width: 960px) { .bar nav { display: flex; } }
+  @media (max-width: 360px) { .bar { padding-left: 0.75rem; gap: 0.5rem; } .bar .brand { font-size: 1rem; } .bar .btn { padding-inline: 0.75rem; font-size: 0.9rem; } }
   .nav-divider { width: 1px; height: 1.1rem; background: rgb(29 27 25 / 0.15); margin: 0 0.15rem; }
   .bar nav a.nav-func { font-weight: 500; opacity: 0.8; }
 
@@ -301,7 +302,7 @@
   .item h4 { color: var(--ink); }
   .item .tag { font-size: 0.95rem; font-weight: 700; color: var(--gold-deep); white-space: nowrap; }
   .item p { font-size: 0.95rem; margin-top: 0.2rem; }
-  .pair { display: grid; gap: 2.5rem; }
+  .pair { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
   figure.sample, figure.bag { margin: 0; }
   .bag-photo { aspect-ratio: 16 / 9; overflow: hidden; border-radius: var(--radius-md); }
   .bag-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; }
@@ -371,7 +372,7 @@
     .manifest header, .item .top { flex-direction: column; gap: 0.25rem; }
     .hall .cap { padding: 2rem 1.25rem 1.5rem; }
   }
-  @media (max-width: 560px) { .sample-downloads .btn { flex: 1 1 100%; } }
+  @media (max-width: 560px) { .sample-downloads .btn { flex: 1 1 100%; white-space: normal; } }
 </style>
 </head>
 <body>

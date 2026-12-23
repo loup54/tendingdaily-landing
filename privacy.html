@@ -8,13 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-HCT4HWGS5W"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-HCT4HWGS5W');
-</script>
+<script src="/consent.js"></script>
 <meta name="color-scheme" content="dark">
 <link rel="stylesheet" href="/doc.css">
 </head>
@@ -31,7 +25,7 @@
 
   <section class="hero">
     <h1>What TendingDaily does with your information.</h1>
-    <p class="meta">Last updated December 10, 2026</p>
+    <p class="meta">Last updated December 23, 2026</p>
     <p class="lead">Plain-language version: we collect the minimum needed to build your liturgy and run the business side, we delete build content automatically, and we don't sell anything.</p>
   </section>
 
@@ -45,6 +39,8 @@
         <li><a href="#scripture">Scripture, and content you can't edit</a></li>
         <li><a href="#automated">Automated decisions</a></li>
         <li><a href="#analytics">Analytics</a></li>
+      <li><a href="#cookies">Cookies and browser storage</a></li>
+      <li><a href="#rights">Your rights, and where data goes</a></li>
       </ul>
     </div>
   </section>
@@ -63,9 +59,11 @@
   <section>
     <h2 id="retention">How long it's kept</h2>
     <ul>
-      <li>Build content (the data behind your booklet or slide deck, and the rendered file itself) is automatically deleted <strong>24 hours</strong> after creation.</li>
+      <li>Build content (the data behind your booklet or slide deck, and the rendered file itself) is automatically deleted <strong>about 24 hours</strong> after creation.</li>
       <li>An uploaded cover photo is deleted the moment your build finishes rendering — it's never kept past that point.</li>
       <li>If you have an account, your email and build count are kept for as long as the account exists, so free-tier and license limits work correctly.</li>
+      <li>For every build we keep a short record: the occasion, language, format and time, linked to your account if you were signed in. It doesn't include anything you typed.</li>
+      <li>If you save a template while signed in, we keep it, including its note, until you delete it or ask us to.</li>
     </ul>
   </section>
 
@@ -77,6 +75,9 @@
       <li><strong>Supabase</strong> — hosts sign-in (magic links) and the database behind accounts and institutional licenses.</li>
       <li><strong>Stripe</strong> — processes subscriptions and institutional billing. Card details go directly to Stripe, not through TendingDaily.</li>
       <li><strong>Google Translate</strong> — used for non-English occasion content.</li>
+      <li><strong>Render</strong> — runs the app and briefly stores your build files.</li>
+      <li><strong>Google Fonts and jsDelivr</strong> — deliver lettering and code files, so they receive your internet address when a page loads.</li>
+      <li><strong>Google Analytics</strong> — only if you allow it (see <a href="#analytics">Analytics</a>).</li>
     </ul>
     <p>None of these are used to sell your data or show you ads. TendingDaily doesn't run ads.</p>
   </section>
@@ -94,7 +95,18 @@
 
   <section>
     <h2 id="analytics">Analytics</h2>
-    <p>This marketing site (tendingdaily.org) uses Google Analytics to see which pages get read. The app itself (app.tendingdaily.org) — where you actually build something — doesn't run any analytics tracking.</p>
+    <p>With your permission, this site and the app use Google Analytics to count visits and see which pages and steps get used. It is off until you choose Allow, and everything works the same if you say no. If you allow it, Google sets cookies whose names start with <code>_ga</code> and receives your device type, approximate location and the pages you view. We don't send Google what you type into a build, your email, or your account.</p>
+    <p>If you subscribe, our server also tells Google Analytics that a subscription started, as a plain count. It carries no name, email or account number.</p>
+    <p>Change your mind at any time: <button type="button" class="td-cookie-settings">open cookie settings</button>.</p>
+    <h2 id="cookies">Cookies and browser storage</h2>
+    <p>Apart from analytics, we only store what the service needs: your analytics choice (six months), your sign-in if you use one, your unfinished draft and free-build count, and your text-size and contrast settings. These stay in your browser. You can clear them there at any time.</p>
+  </section>
+
+  <section>
+    <h2 id="rights">Your rights, and where data goes</h2>
+    <p>TendingDaily is run by OurEnglish.info Pty Ltd (ABN 72 638 878 350), based in Australia. The services above store and process data overseas, mainly in the United States.</p>
+    <p>Wherever you live, you can ask us what we hold about you, and to correct it, delete it or give you a copy. We'll reply within 30 days. If you're not satisfied, you can complain to the Office of the Australian Information Commissioner (oaic.gov.au), or to your local data protection authority in the EU or UK.</p>
+    <p>What you build can show your religion, and may name other people. Please only include details about someone if they, or their family, would be comfortable with it. TendingDaily isn't aimed at children under 13.</p>
   </section>
 
   <section>
@@ -108,7 +120,7 @@
 </main>
 
 <footer>
-  <p>TendingDaily &middot; <a href="/about.html">about</a> &middot; <a href="/terms.html">terms &amp; refunds</a> &middot; founded by Lou Page fsc</p>
+  <p>TendingDaily &middot; <a href="/about.html">about</a> &middot; <a href="/terms.html">terms &amp; refunds</a> &middot; <button type="button" class="td-cookie-settings">cookie settings</button> &middot; founded by Lou Page fsc</p>
 </footer>
 
 </body>
